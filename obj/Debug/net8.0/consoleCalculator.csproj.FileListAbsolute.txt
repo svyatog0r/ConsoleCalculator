@@ -1,0 +1,14 @@
+e:\VScodeC#\consoleCalculator\obj\Debug\net8.0\consoleCalculator.GeneratedMSBuildEditorConfig.editorconfig
+e:\VScodeC#\consoleCalculator\obj\Debug\net8.0\consoleCalculator.AssemblyInfoInputs.cache
+e:\VScodeC#\consoleCalculator\obj\Debug\net8.0\consoleCalculator.AssemblyInfo.cs
+e:\VScodeC#\consoleCalculator\obj\Debug\net8.0\consoleCalculator.csproj.CoreCompileInputs.cache
+e:\VScodeC#\consoleCalculator\bin\Debug\net8.0\consoleCalculator.exe
+E:\VScodeC#\consoleCalculator\bin\Debug\net8.0\consoleCalculator.deps.json
+E:\VScodeC#\consoleCalculator\bin\Debug\net8.0\consoleCalculator.runtimeconfig.json
+e:\VScodeC#\consoleCalculator\bin\Debug\net8.0\consoleCalculator.dll
+e:\VScodeC#\consoleCalculator\bin\Debug\net8.0\consoleCalculator.pdb
+e:\VScodeC#\consoleCalculator\obj\Debug\net8.0\consoleCalculator.dll
+e:\VScodeC#\consoleCalculator\obj\Debug\net8.0\refint\consoleCalculator.dll
+e:\VScodeC#\consoleCalculator\obj\Debug\net8.0\consoleCalculator.pdb
+E:\VScodeC#\consoleCalculator\obj\Debug\net8.0\consoleCalculator.genruntimeconfig.cache
+E:\VScodeC#\consoleCalculator\obj\Debug\net8.0\ref\consoleCalculator.dll
